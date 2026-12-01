@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "policy": "所有数字必须核验自官方来源才展示；未核验的字段为 null，由管线抓官方页面后回填",
   "provenance": [
     {
@@ -30,7 +30,7 @@
       ],
       "label": "Claude · Google Play 各区内购区间",
       "status": "verified",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）"
     },
     {
@@ -51,7 +51,7 @@
       "label": "ChatGPT · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-grok",
@@ -71,7 +71,7 @@
       "label": "Grok · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "chatgpt-web",
@@ -113,7 +113,7 @@
       ],
       "label": "购买力平价换算率（IMF PPPEX）",
       "status": "verified",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
       "source": "IMF DataMapper API（PPPEX，2026 年值）"
     },
     {
@@ -131,8 +131,9 @@
         "gemini"
       ],
       "label": "Gemini · Google Play 各区内购区间",
-      "status": "pending",
-      "source": "play.google.com 各区商店页，待管线抓取"
+      "status": "verified",
+      "source": "play.google.com 各区商店页（管线直抓，1/18 区）",
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-perplexity",
@@ -152,7 +153,7 @@
       "label": "Perplexity · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-copilot",
@@ -192,7 +193,7 @@
       "label": "CapCut · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，17/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-characterai",
@@ -211,7 +212,7 @@
       "label": "Character.AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-suno",
@@ -231,7 +232,7 @@
       "label": "Suno · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-kling",
@@ -251,7 +252,7 @@
       "label": "Kling AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-sora",
@@ -289,7 +290,7 @@
       "label": "Kimi · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-glm",
@@ -308,7 +309,7 @@
       "label": "GLM · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-leonardo",
@@ -328,7 +329,7 @@
       "label": "Leonardo AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-manus",
@@ -348,7 +349,7 @@
       "label": "Manus · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-01"
     },
     {
       "key": "appstore-catcosplay",
@@ -756,7 +757,7 @@
           "max5x": 124.99,
           "max20x": 249.99,
           "play": "ARS 29,900.00 - ARS 373,750.00",
-          "ppp": 44.48
+          "ppp": 44.69
         },
         "eg": {
           "pro": 19.24,
@@ -1069,7 +1070,7 @@
           "localAmount": 19.99,
           "go": 5.99,
           "pro": 100,
-          "ppp": 44.46,
+          "ppp": 44.67,
           "play": "ARS 8,955.05 - ARS 747,500.00"
         }
       },
@@ -1245,7 +1246,7 @@
           "local": "USD 30.00",
           "localAmount": 30,
           "heavy": 300,
-          "ppp": 66.72,
+          "ppp": 67.04,
           "play": "ARS 7,475.00 - ARS 3,900,000.00"
         }
       },
@@ -1296,7 +1297,11 @@
         "sellerRe": "Google"
       },
       "web": null,
-      "regions": {}
+      "regions": {
+        "ph": {
+          "play": "₱3.00 - ₱58,000.00"
+        }
+      }
     },
     "perplexity": {
       "label": "Perplexity",
@@ -1467,7 +1472,7 @@
           "local": "USD 20.00",
           "localAmount": 20,
           "max": 200,
-          "ppp": 44.48,
+          "ppp": 44.69,
           "play": "ARS 7,475.00 - ARS 2,990,000.00"
         }
       }
@@ -1616,7 +1621,7 @@
           "pro": 20,
           "local": "USD 20.00",
           "localAmount": 20,
-          "ppp": 44.48
+          "ppp": 44.69
         }
       }
     },
@@ -1757,7 +1762,7 @@
           "pro": 6.99,
           "local": "USD 6.99",
           "localAmount": 6.99,
-          "ppp": 15.55,
+          "ppp": 15.62,
           "play": "ARS 1,465.10 - ARS 1,345,500.00"
         }
       }
@@ -2015,7 +2020,7 @@
           "pro": 10,
           "local": "USD 10.00",
           "localAmount": 10,
-          "ppp": 22.24,
+          "ppp": 22.35,
           "premier": 30,
           "play": "ARS 4,470.05 - ARS 1,076,400.00"
         }
@@ -2186,7 +2191,7 @@
           "standard": 1.19,
           "local": "USD 1.19",
           "localAmount": 1.19,
-          "ppp": 2.65,
+          "ppp": 2.66,
           "play": "ARS 882.05 - ARS 5,776,665.05"
         }
       }
@@ -2382,7 +2387,7 @@
           "pro": 19,
           "local": "USD 19.00",
           "localAmount": 19,
-          "ppp": 42.26,
+          "ppp": 42.46,
           "play": "ARS 28,405.00 - ARS 556,140.00"
         }
       }
@@ -2622,7 +2627,7 @@
           "premium": 39.99,
           "local": "USD 39.99",
           "localAmount": 39.99,
-          "ppp": 88.94,
+          "ppp": 89.36,
           "play": "ARS 13,679.25 - ARS 1,121,235.05"
         }
       }
@@ -2707,7 +2712,7 @@
           "ppp": 66.77
         },
         "in": {
-          "play": "₹1,100.00 - ₹5,60,800.00",
+          "play": "₹1,999.00 - ₹24,987.50",
           "pro": 20.82,
           "local": "₹ 1,999",
           "localAmount": 1999,
@@ -2776,7 +2781,7 @@
           "pro": 39.99,
           "local": "USD 39.99",
           "localAmount": 39.99,
-          "ppp": 88.94,
+          "ppp": 89.36,
           "play": "ARS 15,100.00 - ARS 7,567,000.00"
         }
       }
@@ -2981,7 +2986,7 @@
           "local": "USD 4.99",
           "localAmount": 4.99,
           "family": 9.49,
-          "ppp": 11.1,
+          "ppp": 11.15,
           "play": "ARS 74.75 - ARS 1,494,985.05"
         }
       }
@@ -3077,7 +3082,7 @@
           "play": "£0.89 - £1,950.00"
         },
         "dk": {
-          "play": "8,00 kr. - 16.790,00 kr."
+          "play": "16,00 kr. - 1.799,00 kr."
         },
         "ar": {
           "play": "ARS 1,480.05 - ARS 3,900,000.00"
