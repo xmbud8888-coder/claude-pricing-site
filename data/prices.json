@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "policy": "所有数字必须核验自官方来源才展示；未核验的字段为 null，由管线抓官方页面后回填",
   "provenance": [
     {
@@ -30,7 +30,7 @@
       ],
       "label": "Claude · Google Play 各区内购区间",
       "status": "verified",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）"
     },
     {
@@ -51,7 +51,7 @@
       "label": "ChatGPT · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-grok",
@@ -71,7 +71,7 @@
       "label": "Grok · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "chatgpt-web",
@@ -153,7 +153,7 @@
       "label": "Perplexity · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-copilot",
@@ -193,7 +193,7 @@
       "label": "CapCut · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，17/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-characterai",
@@ -212,7 +212,7 @@
       "label": "Character.AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-suno",
@@ -232,7 +232,7 @@
       "label": "Suno · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-kling",
@@ -252,7 +252,7 @@
       "label": "Kling AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-sora",
@@ -290,7 +290,7 @@
       "label": "Kimi · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-glm",
@@ -309,7 +309,7 @@
       "label": "GLM · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-leonardo",
@@ -329,7 +329,7 @@
       "label": "Leonardo AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-manus",
@@ -349,7 +349,7 @@
       "label": "Manus · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-20"
     },
     {
       "key": "appstore-catcosplay",
@@ -846,7 +846,7 @@
           "localAmount": 22,
           "max5x": 170.09,
           "max20x": 340.2,
-          "play": "€5.00 - €509.99",
+          "play": "€22.00 - €275.00",
           "ppp": 34.21
         },
         "br": {
@@ -1853,7 +1853,7 @@
           "play": "₱65.00 - ₱6,850.00"
         },
         "in": {
-          "play": "₹100.00 - ₹11,200.00"
+          "play": "₹45.00 - ₹5,800.00"
         },
         "tr": {
           "play": "TRY 50.99 - TRY 5,579.99"
@@ -2970,7 +2970,7 @@
           "ppp": 10.07
         },
         "kr": {
-          "play": "₩70 - ₩700,000"
+          "play": "₩14 - ₩700,000"
         },
         "mx": {
           "play": "MX$1.20 - MX$17,200.00",
