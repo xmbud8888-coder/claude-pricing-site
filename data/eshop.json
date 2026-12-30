@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "policy": "所有数字必须核验自任天堂官方价格接口才展示；拿不到的 国家×游戏 为 null（站上显示待核验），绝不估算",
   "source": {
     "prices": "api.ec.nintendo.com/v1/price（任天堂官方 eShop 价格接口，逐国批量直抓，主字段为 regular_price 常规价）",
@@ -56,17 +56,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -76,82 +76,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6578,
-          "usd": 40.46
+          "usd": 40.44
         },
         "hk": null,
         "kr": null
@@ -177,23 +177,23 @@
         "ca": {
           "cur": "CAD",
           "price": 66.99,
-          "usd": 46.67,
+          "usd": 46.56,
           "discountPrice": 10.04,
-          "discountUsd": 7
+          "discountUsd": 6.98
         },
         "mx": {
           "cur": "MXN",
           "price": 800,
-          "usd": 40.19,
+          "usd": 40.2,
           "discountPrice": 120,
           "discountUsd": 6.03
         },
         "br": {
           "cur": "BRL",
           "price": 284.9,
-          "usd": 50.27,
+          "usd": 50.16,
           "discountPrice": 42.73,
-          "discountUsd": 7.54
+          "discountUsd": 7.52
         },
         "ar": {
           "cur": "ARS",
@@ -205,112 +205,112 @@
         "cl": {
           "cur": "CLP",
           "price": 45799,
-          "usd": 45.12,
+          "usd": 45.02,
           "discountPrice": 6869,
-          "discountUsd": 6.77
+          "discountUsd": 6.75
         },
         "co": {
           "cur": "COP",
           "price": 191000,
-          "usd": 56.04,
+          "usd": 55.88,
           "discountPrice": 28650,
-          "discountUsd": 8.41
+          "discountUsd": 8.38
         },
         "pe": {
           "cur": "PEN",
           "price": 170,
-          "usd": 48.63,
+          "usd": 48.55,
           "discountPrice": 25.5,
-          "discountUsd": 7.3
+          "discountUsd": 7.28
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86,
+          "usd": 63.79,
           "discountPrice": 7.49,
-          "discountUsd": 9.57
+          "discountUsd": 9.56
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06,
+          "usd": 63.89,
           "discountPrice": 8.99,
-          "discountUsd": 9.6
+          "discountUsd": 9.58
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06,
+          "usd": 63.89,
           "discountPrice": 8.99,
-          "discountUsd": 9.6
+          "discountUsd": 9.58
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06,
+          "usd": 63.89,
           "discountPrice": 8.99,
-          "discountUsd": 9.6
+          "discountUsd": 9.58
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06,
+          "usd": 63.89,
           "discountPrice": 8.99,
-          "discountUsd": 9.6
+          "discountUsd": 9.58
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06,
+          "usd": 63.89,
           "discountPrice": 8.99,
-          "discountUsd": 9.6
+          "discountUsd": 9.58
         },
         "pl": {
           "cur": "PLN",
           "price": 259,
-          "usd": 62.33,
+          "usd": 62.16,
           "discountPrice": 38.85,
-          "discountUsd": 9.35
+          "discountUsd": 9.32
         },
         "no": {
           "cur": "NOK",
           "price": 649,
-          "usd": 65.24,
+          "usd": 64.95,
           "discountPrice": 97,
-          "discountUsd": 9.75
+          "discountUsd": 9.71
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26,
+          "usd": 69.09,
           "discountPrice": 8.98,
-          "discountUsd": 10.38
+          "discountUsd": 10.36
         },
         "za": {
           "cur": "ZAR",
           "price": 1149,
-          "usd": 64.4,
+          "usd": 64.26,
           "discountPrice": 172.35,
-          "discountUsd": 9.66
+          "discountUsd": 9.64
         },
         "au": {
           "cur": "AUD",
           "price": 84.95,
-          "usd": 55.27,
+          "usd": 55.24,
           "discountPrice": 12.74,
           "discountUsd": 8.29
         },
         "nz": {
           "cur": "NZD",
           "price": 104.95,
-          "usd": 56.43,
+          "usd": 56.32,
           "discountPrice": 15.74,
-          "discountUsd": 8.46
+          "discountUsd": 8.45
         },
         "jp": {
           "cur": "JPY",
           "price": 6578,
-          "usd": 40.46,
+          "usd": 40.44,
           "discountPrice": 986,
           "discountUsd": 6.06
         },
@@ -336,17 +336,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -356,82 +356,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6500,
-          "usd": 39.98
+          "usd": 39.96
         },
         "hk": null,
         "kr": null
@@ -455,17 +455,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -475,82 +475,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6578,
-          "usd": 40.46
+          "usd": 40.44
         },
         "hk": null,
         "kr": null
@@ -574,17 +574,17 @@
         "ca": {
           "cur": "CAD",
           "price": 49.99,
-          "usd": 34.83
+          "usd": 34.75
         },
         "mx": {
           "cur": "MXN",
           "price": 805,
-          "usd": 40.44
+          "usd": 40.45
         },
         "br": {
           "cur": "BRL",
           "price": 184,
-          "usd": 32.47
+          "usd": 32.4
         },
         "ar": {
           "cur": "ARS",
@@ -594,82 +594,82 @@
         "cl": {
           "cur": "CLP",
           "price": 36355,
-          "usd": 35.82
+          "usd": 35.74
         },
         "co": {
           "cur": "COP",
           "price": 173870,
-          "usd": 51.01
+          "usd": 50.87
         },
         "pe": {
           "cur": "PEN",
           "price": 154,
-          "usd": 44.06
+          "usd": 43.98
         },
         "gb": {
           "cur": "GBP",
           "price": 34.99,
-          "usd": 44.7
+          "usd": 44.65
         },
         "de": {
           "cur": "EUR",
           "price": 39.99,
-          "usd": 42.7
+          "usd": 42.59
         },
         "fr": {
           "cur": "EUR",
           "price": 39.99,
-          "usd": 42.7
+          "usd": 42.59
         },
         "es": {
           "cur": "EUR",
           "price": 39.99,
-          "usd": 42.7
+          "usd": 42.59
         },
         "it": {
           "cur": "EUR",
           "price": 39.99,
-          "usd": 42.7
+          "usd": 42.59
         },
         "nl": {
           "cur": "EUR",
           "price": 39.99,
-          "usd": 42.7
+          "usd": 42.59
         },
         "pl": {
           "cur": "PLN",
           "price": 169.8,
-          "usd": 40.87
+          "usd": 40.75
         },
         "no": {
           "cur": "NOK",
           "price": 399,
-          "usd": 40.11
+          "usd": 39.93
         },
         "ch": {
           "cur": "CHF",
           "price": 51.9,
-          "usd": 60.01
+          "usd": 59.86
         },
         "za": {
           "cur": "ZAR",
           "price": 729,
-          "usd": 40.86
+          "usd": 40.77
         },
         "au": {
           "cur": "AUD",
           "price": 59.95,
-          "usd": 39.01
+          "usd": 38.99
         },
         "nz": {
           "cur": "NZD",
           "price": 69.95,
-          "usd": 37.61
+          "usd": 37.54
         },
         "jp": {
           "cur": "JPY",
           "price": 3990,
-          "usd": 24.54
+          "usd": 24.53
         },
         "hk": null,
         "kr": null
@@ -729,17 +729,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -749,82 +749,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 89.95,
-          "usd": 58.52
+          "usd": 58.5
         },
         "nz": {
           "cur": "NZD",
           "price": 99.95,
-          "usd": 53.75
+          "usd": 53.63
         },
         "jp": {
           "cur": "JPY",
           "price": 7100,
-          "usd": 43.67
+          "usd": 43.64
         },
         "hk": null,
         "kr": null
@@ -848,17 +848,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -868,82 +868,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6500,
-          "usd": 39.98
+          "usd": 39.96
         },
         "hk": null,
         "kr": null
@@ -967,17 +967,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -987,82 +987,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6500,
-          "usd": 39.98
+          "usd": 39.96
         },
         "hk": null,
         "kr": null
@@ -1086,17 +1086,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -1106,82 +1106,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6500,
-          "usd": 39.98
+          "usd": 39.96
         },
         "hk": null,
         "kr": null
@@ -1205,17 +1205,17 @@
         "ca": {
           "cur": "CAD",
           "price": 99.99,
-          "usd": 69.67
+          "usd": 69.5
         },
         "mx": {
           "cur": "MXN",
           "price": 1449,
-          "usd": 72.79
+          "usd": 72.82
         },
         "br": {
           "cur": "BRL",
           "price": 389.9,
-          "usd": 68.8
+          "usd": 68.65
         },
         "ar": {
           "cur": "ARS",
@@ -1225,82 +1225,82 @@
         "cl": {
           "cur": "CLP",
           "price": 71990,
-          "usd": 70.92
+          "usd": 70.76
         },
         "co": {
           "cur": "COP",
           "price": 279900,
-          "usd": 82.12
+          "usd": 81.89
         },
         "pe": {
           "cur": "PEN",
           "price": 279,
-          "usd": 79.82
+          "usd": 79.67
         },
         "gb": {
           "cur": "GBP",
           "price": 58.99,
-          "usd": 75.35
+          "usd": 75.27
         },
         "de": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "fr": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "es": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "it": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "nl": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "pl": {
           "cur": "PLN",
           "price": 297.8,
-          "usd": 71.67
+          "usd": 71.47
         },
         "no": {
           "cur": "NOK",
           "price": 829,
-          "usd": 83.34
+          "usd": 82.96
         },
         "ch": {
           "cur": "CHF",
           "price": 69.9,
-          "usd": 80.83
+          "usd": 80.62
         },
         "za": {
           "cur": "ZAR",
           "price": 1469,
-          "usd": 82.33
+          "usd": 82.15
         },
         "au": {
           "cur": "AUD",
           "price": 89.95,
-          "usd": 58.52
+          "usd": 58.5
         },
         "nz": {
           "cur": "NZD",
           "price": 99.95,
-          "usd": 53.75
+          "usd": 53.63
         },
         "jp": {
           "cur": "JPY",
           "price": 7980,
-          "usd": 49.09
+          "usd": 49.05
         },
         "hk": null,
         "kr": null
@@ -1324,17 +1324,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -1344,82 +1344,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 6578,
-          "usd": 40.46
+          "usd": 40.44
         },
         "hk": null,
         "kr": null
@@ -1443,17 +1443,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -1463,82 +1463,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 7100,
-          "usd": 43.67
+          "usd": 43.64
         },
         "hk": null,
         "kr": null
@@ -1562,17 +1562,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -1582,82 +1582,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 59.99,
-          "usd": 76.63
+          "usd": 76.55
         },
         "de": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "fr": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "es": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "it": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "nl": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "pl": {
           "cur": "PLN",
           "price": 289.8,
-          "usd": 69.75
+          "usd": 69.55
         },
         "no": {
           "cur": "NOK",
           "price": 769,
-          "usd": 77.31
+          "usd": 76.96
         },
         "ch": {
           "cur": "CHF",
           "price": 69.9,
-          "usd": 80.83
+          "usd": 80.62
         },
         "za": {
           "cur": "ZAR",
           "price": 1329,
-          "usd": 74.49
+          "usd": 74.32
         },
         "au": {
           "cur": "AUD",
           "price": 89.95,
-          "usd": 58.52
+          "usd": 58.5
         },
         "nz": {
           "cur": "NZD",
           "price": 99.95,
-          "usd": 53.75
+          "usd": 53.63
         },
         "jp": {
           "cur": "JPY",
           "price": 7920,
-          "usd": 48.72
+          "usd": 48.68
         },
         "hk": null,
         "kr": null
@@ -1681,17 +1681,17 @@
         "ca": {
           "cur": "CAD",
           "price": 84.99,
-          "usd": 59.22
+          "usd": 59.08
         },
         "mx": {
           "cur": "MXN",
           "price": 1229,
-          "usd": 61.74
+          "usd": 61.76
         },
         "br": {
           "cur": "BRL",
           "price": 329.9,
-          "usd": 58.22
+          "usd": 58.08
         },
         "ar": {
           "cur": "ARS",
@@ -1701,82 +1701,82 @@
         "cl": {
           "cur": "CLP",
           "price": 61990,
-          "usd": 61.07
+          "usd": 60.93
         },
         "co": {
           "cur": "COP",
           "price": 239900,
-          "usd": 70.38
+          "usd": 70.19
         },
         "pe": {
           "cur": "PEN",
           "price": 239,
-          "usd": 68.37
+          "usd": 68.25
         },
         "gb": {
           "cur": "GBP",
           "price": 49.99,
-          "usd": 63.86
+          "usd": 63.79
         },
         "de": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "fr": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "es": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "it": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "nl": {
           "cur": "EUR",
           "price": 59.99,
-          "usd": 64.06
+          "usd": 63.89
         },
         "pl": {
           "cur": "PLN",
           "price": 249.8,
-          "usd": 60.12
+          "usd": 59.95
         },
         "no": {
           "cur": "NOK",
           "price": 659,
-          "usd": 66.25
+          "usd": 65.95
         },
         "ch": {
           "cur": "CHF",
           "price": 59.9,
-          "usd": 69.26
+          "usd": 69.09
         },
         "za": {
           "cur": "ZAR",
           "price": 1129,
-          "usd": 63.28
+          "usd": 63.14
         },
         "au": {
           "cur": "AUD",
           "price": 79.95,
-          "usd": 52.02
+          "usd": 51.99
         },
         "nz": {
           "cur": "NZD",
           "price": 89.95,
-          "usd": 48.37
+          "usd": 48.27
         },
         "jp": {
           "cur": "JPY",
           "price": 8700,
-          "usd": 53.51
+          "usd": 53.48
         },
         "hk": null,
         "kr": null
@@ -1800,17 +1800,17 @@
         "ca": {
           "cur": "CAD",
           "price": 99.99,
-          "usd": 69.67
+          "usd": 69.5
         },
         "mx": {
           "cur": "MXN",
           "price": 1449,
-          "usd": 72.79
+          "usd": 72.82
         },
         "br": {
           "cur": "BRL",
           "price": 389.9,
-          "usd": 68.8
+          "usd": 68.65
         },
         "ar": {
           "cur": "ARS",
@@ -1820,82 +1820,82 @@
         "cl": {
           "cur": "CLP",
           "price": 71990,
-          "usd": 70.92
+          "usd": 70.76
         },
         "co": {
           "cur": "COP",
           "price": 279900,
-          "usd": 82.12
+          "usd": 81.89
         },
         "pe": {
           "cur": "PEN",
           "price": 279,
-          "usd": 79.82
+          "usd": 79.67
         },
         "gb": {
           "cur": "GBP",
           "price": 59.99,
-          "usd": 76.63
+          "usd": 76.55
         },
         "de": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "fr": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "es": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "it": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "nl": {
           "cur": "EUR",
           "price": 69.99,
-          "usd": 74.74
+          "usd": 74.55
         },
         "pl": {
           "cur": "PLN",
           "price": 289.8,
-          "usd": 69.75
+          "usd": 69.55
         },
         "no": {
           "cur": "NOK",
           "price": 769,
-          "usd": 77.31
+          "usd": 76.96
         },
         "ch": {
           "cur": "CHF",
           "price": 69.9,
-          "usd": 80.83
+          "usd": 80.62
         },
         "za": {
           "cur": "ZAR",
           "price": 1329,
-          "usd": 74.49
+          "usd": 74.32
         },
         "au": {
           "cur": "AUD",
           "price": 89.95,
-          "usd": 58.52
+          "usd": 58.5
         },
         "nz": {
           "cur": "NZD",
           "price": 99.95,
-          "usd": 53.75
+          "usd": 53.63
         },
         "jp": {
           "cur": "JPY",
           "price": 7900,
-          "usd": 48.59
+          "usd": 48.56
         },
         "hk": null,
         "kr": null
