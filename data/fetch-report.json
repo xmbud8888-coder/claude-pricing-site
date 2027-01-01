@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-31T10:57:18.712Z",
+  "ranAt": "2027-01-01T11:06:20.825Z",
   "apple": {
     "claude": {
       "us": {
@@ -141,170 +141,88 @@
         ]
       },
       "dk": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       }
     },
     "chatgpt": {
       "us": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "jp": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "¥3,000",
-          "¥1,400",
-          "¥16,800",
-          "¥30,000",
-          "¥84,000"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "pk": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ca": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ar": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "eg": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "au": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ph": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₱ 300.00",
-          "₱ 999.00",
-          "₱ 6,490.00",
-          "₱ 9,990.00",
-          "₱ 319.00",
-          "₱ 1,270.00",
-          "₱ 255.00",
-          "₱ 32,490.00"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "in": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₹ 399",
-          "₹ 1,999",
-          "₹ 10,699",
-          "₹ 509",
-          "₹ 19,900",
-          "₹ 2,049",
-          "₹ 405",
-          "₹ 5,099"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "tr": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₺999,99",
-          "₺249,99",
-          "₺5.299,99",
-          "₺309,00",
-          "₺9.999,99",
-          "₺1.229,99",
-          "₺244,99",
-          "₺26.499,00"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ng": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₦9,000",
-          "₦30,000",
-          "₦ 31,500.00",
-          "₦ 6,900.00",
-          "₦ 144,900.00",
-          "₦ 8,100.00",
-          "₦ 299,900.00",
-          "₦ 6,500.00"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "kr": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          ". 원"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "mx": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "de": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "fr": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "br": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "R$ 99,90",
-          "R$ 39,90",
-          "R$ 524,90",
-          "R$ 27,50",
-          "R$ 999,90",
-          "R$ 110,90",
-          "R$ 22,00",
-          "R$ 2.599,90"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "gb": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "£500",
-          "£19.99",
-          "£6.99",
-          "£88.90",
-          "£5.00",
-          "£200.00",
-          "£20.00",
-          "£4.00"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "dk": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       }
     },
     "grok": {
       "us": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "jp": {
         "ok": true,
@@ -465,7 +383,8 @@
           "¥2,900",
           "¥720",
           "¥290",
-          "¥32,000"
+          "¥32,000",
+          "¥7,200"
         ]
       },
       "pk": {
@@ -641,8 +560,8 @@
           "₱ 12,990.00",
           "₱ 1,490.00",
           "₱ 999.00",
-          "₱ 5,990.00",
-          "₱ 2,990.00"
+          "₱ 2,990.00",
+          "₱ 5,990.00"
         ]
       },
       "in": {
@@ -679,8 +598,8 @@
           "₦ 7,900.00",
           "₦ 14,900.00",
           "₦ 299,900.00",
-          "₦ 149,900.00",
-          "₦ 39,900.00"
+          "₦ 39,900.00",
+          "₦ 149,900.00"
         ]
       },
       "kr": {
@@ -715,8 +634,8 @@
           "R$ 149,90",
           "R$ 1.299,90",
           "R$ 599,90",
-          "R$ 1.499,90",
-          "R$ 299,90"
+          "R$ 299,90",
+          "R$ 1.499,90"
         ]
       },
       "gb": {
@@ -900,8 +819,7 @@
         "ok": true,
         "iaps": [],
         "probe": [
-          ", 원",
-          ". 원"
+          ", 원"
         ]
       },
       "mx": {
@@ -961,8 +879,8 @@
           "¥150",
           "¥800",
           "¥400",
-          "¥15,000",
           "¥500",
+          "¥15,000",
           "¥8,000"
         ]
       },
@@ -1145,18 +1063,8 @@
         "probe": []
       },
       "ph": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₱ 599.00",
-          "₱ 1,990.00",
-          "₱ 299.00",
-          "₱ 5,990.00",
-          "₱ 199.00",
-          "₱ 249.00",
-          "₱ 499.00",
-          "₱ 999.00"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "in": {
         "ok": true,
@@ -1165,8 +1073,8 @@
           "₹ 999",
           "₹ 2,999",
           "₹ 299",
-          "₹ 9,900",
           "₹ 499",
+          "₹ 9,900",
           "₹ 399",
           "₹ 799",
           "₹ 1,999"
@@ -1194,9 +1102,9 @@
           "₦ 14,900.00",
           "₦ 49,900.00",
           "₦ 4,900.00",
+          "₦ 7,900.00",
           "₦ 149,900.00",
           "₦ 6,900.00",
-          "₦ 7,900.00",
           "₦ 12,900.00"
         ]
       },
@@ -1240,10 +1148,10 @@
         "probe": [
           "£10.00",
           "£30.00",
-          "£2.99",
           "£99.00",
-          "£4.99",
+          "£2.99",
           "£4.00",
+          "£4.99",
           "£8.00",
           "£19.99"
         ]
@@ -1270,8 +1178,8 @@
           "¥200",
           "¥6,000",
           "¥1,320",
-          "¥8,000",
-          "¥1,420"
+          "¥1,420",
+          "¥8,000"
         ]
       },
       "pk": {
@@ -1393,8 +1301,8 @@
           "R$ 9,90",
           "R$ 49,90",
           "R$ 59,90",
-          "R$ 129,90",
           "R$ 199,90",
+          "R$ 129,90",
           "R$ 43,90"
         ]
       },
@@ -1767,52 +1675,20 @@
         ]
       },
       "in": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₹ 1,499",
-          "₹ 3,999",
-          "₹ 7,900",
-          "₹ 6,900",
-          "₹ 1,299",
-          "₹ 14,900",
-          "₹ 24,900",
-          "₹ 39,900"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "tr": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₺399,99",
-          "₺999,99",
-          "₺1.999,99",
-          "₺3.999,99",
-          "₺9.999,99",
-          "₺799,99",
-          "₺19.999,99",
-          "₺14.999,99"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ng": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "₦ 7,900.00",
-          "₦ 19,900.00",
-          "₦ 39,900.00",
-          "₦ 79,900.00",
-          "₦ 99,900.00",
-          "₦ 199,900.00",
-          "₦ 399,900.00"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "kr": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          ". 원"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "mx": {
         "ok": true,
@@ -1851,8 +1727,8 @@
           "£12.00",
           "£69.00",
           "£79.99",
-          "£249.00",
           "£149.99",
+          "£249.00",
           "£399.99"
         ]
       },
@@ -1925,7 +1801,8 @@
           "₹ 3,999",
           "₹ 5,900",
           "₹ 9,900",
-          "₹ 7,900"
+          "₹ 7,900",
+          "₹ 19,900"
         ]
       },
       "tr": {
@@ -1936,9 +1813,8 @@
           "₺999,99",
           "₺2.999,99",
           "₺1.299,99",
-          "₺3.999,99",
           "₺4.999,99",
-          "₺9.999,99"
+          "₺3.999,99"
         ]
       },
       "ng": {
@@ -2163,8 +2039,8 @@
           "¥1,270",
           "¥450",
           "¥12,700",
-          "¥8,000",
           "¥1,500",
+          "¥8,000",
           "¥4,000",
           "¥4,500",
           "¥100"
@@ -2205,8 +2081,8 @@
           "₱ 2,890.00",
           "₱ 3,490.00",
           "₱ 599.00",
-          "₱ 199.00",
-          "₱ 1,320.00"
+          "₱ 1,320.00",
+          "₱ 199.00"
         ]
       },
       "in": {
@@ -2437,9 +2313,8 @@
         "probe": []
       },
       "ca": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ar": {
         "ok": true,
@@ -2497,7 +2372,8 @@
         "iaps": [],
         "probe": [
           "kr.",
-          ", 원"
+          ", 원",
+          ". 원"
         ]
       },
       "mx": {
@@ -2532,7 +2408,8 @@
         "iaps": [],
         "probe": [
           "£13.99",
-          "£20.99"
+          "£20.99",
+          "£8.99"
         ]
       },
       "dk": {
@@ -2568,75 +2445,56 @@
         "probe": []
       },
       "eg": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "au": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ph": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "in": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "tr": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "ng": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "kr": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          ".원",
-          "0원",
-          ", 원"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "mx": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "de": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "fr": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "br": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "gb": {
-        "ok": true,
-        "iaps": [],
-        "probe": [
-          "£11"
-        ]
+        "ok": false,
+        "reason": "HTTP 429"
       },
       "dk": {
-        "ok": true,
-        "iaps": [],
-        "probe": []
+        "ok": false,
+        "reason": "HTTP 429"
       }
     }
   },
@@ -3986,7 +3844,7 @@
       },
       "jp": {
         "ok": true,
-        "range": "¥7 - ¥790,500"
+        "range": "¥580 - ¥17,200"
       },
       "pk": {
         "ok": true,
@@ -4078,21 +3936,30 @@
     },
     "xai-models": {
       "ok": true,
-      "hash": "b047a0289f059e69",
-      "changedSinceLastRun": false,
-      "added": [],
-      "removed": []
+      "hash": "a0ccd95397115c96",
+      "changedSinceLastRun": true,
+      "added": [
+        "$1.00",
+        "$3.00",
+        "$45",
+        "$75",
+        "grok-5-beta"
+      ],
+      "removed": [
+        "$44",
+        "grok-47"
+      ]
     }
   },
   "warnings": [
     "discoverApple(sora): 候选 id6744034028 校验不符（无结果 / ）",
-    "discoverApple(sora): 未找到开发商匹配（候选：Dora - AI Video Generator 2/SMART WIDGET LABS COMPANY LIMITED; Prompts for Sora AI: MXT/Traian Rusanescu; SorAI: AI Video Generator Pro/Vlada Lapa）",
-    "discoverApple(catcosplay): 未找到开发商匹配（候选：Meow Match/Ember Entertainment, Inc.; Neko Atsume: Kitty Collector/Hit-Point Co., Ltd.; Cat Game (Classic)/Michael McMahon）",
+    "discoverApple(sora): 未找到开发商匹配（候选：Dora - AI Video Generator 2/SMART WIDGET LABS COMPANY LIMITED; Prompts for Sora AI: MXT/Traian Rusanescu; ChatGPT/OpenAI OpCo, LLC）",
+    "discoverApple(catcosplay): 未找到开发商匹配（候选：Meow Match/Ember Entertainment, Inc.; Cat Game - The Cats Collector!/MinoMonsters Inc.; The Battle Cats/ponos corporation）",
     "discoverPlay(sora): 候选包名均未命中",
     "discoverPlay(catcosplay): 候选包名均未命中"
   ],
   "imfPPP": {
     "ok": true,
-    "year": "2026"
+    "year": "2027"
   }
 }

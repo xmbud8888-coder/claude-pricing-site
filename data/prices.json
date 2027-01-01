@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "policy": "所有数字必须核验自官方来源才展示；未核验的字段为 null，由管线抓官方页面后回填",
   "provenance": [
     {
@@ -30,7 +30,7 @@
       ],
       "label": "Claude · Google Play 各区内购区间",
       "status": "verified",
-      "verifiedAt": "2026-12-31",
+      "verifiedAt": "2027-01-01",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）"
     },
     {
@@ -51,7 +51,7 @@
       "label": "ChatGPT · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-grok",
@@ -71,7 +71,7 @@
       "label": "Grok · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "chatgpt-web",
@@ -113,8 +113,8 @@
       ],
       "label": "购买力平价换算率（IMF PPPEX）",
       "status": "verified",
-      "verifiedAt": "2026-12-31",
-      "source": "IMF DataMapper API（PPPEX，2026 年值）"
+      "verifiedAt": "2027-01-01",
+      "source": "IMF DataMapper API（PPPEX，2027 年值）"
     },
     {
       "key": "appstore-gemini",
@@ -153,7 +153,7 @@
       "label": "Perplexity · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-copilot",
@@ -193,7 +193,7 @@
       "label": "CapCut · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，17/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-characterai",
@@ -212,7 +212,7 @@
       "label": "Character.AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-suno",
@@ -232,7 +232,7 @@
       "label": "Suno · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-kling",
@@ -252,7 +252,7 @@
       "label": "Kling AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-sora",
@@ -290,7 +290,7 @@
       "label": "Kimi · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-glm",
@@ -309,7 +309,7 @@
       "label": "GLM · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-leonardo",
@@ -329,7 +329,7 @@
       "label": "Leonardo AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-manus",
@@ -349,7 +349,7 @@
       "label": "Manus · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-01"
     },
     {
       "key": "appstore-catcosplay",
@@ -391,7 +391,7 @@
       "tax": "含 10% 消费税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 94.142,
+      "pppex": 93.052,
       "lat": 36.2,
       "lon": 138.3
     },
@@ -403,7 +403,7 @@
       "tax": "数字服务税按省 15–16%",
       "risk": "中",
       "riskNote": "需本地账单地址、IP 与礼品卡",
-      "pppex": 69.855,
+      "pppex": 74.184,
       "lat": 30.4,
       "lon": 69.3
     },
@@ -427,7 +427,7 @@
       "tax": "21% IVA + 8% 数字税",
       "risk": "中",
       "riskNote": "需本地账单地址、IP 与礼品卡",
-      "pppex": 719.833,
+      "pppex": 840.052,
       "lat": -38.4,
       "lon": -63.6
     },
@@ -439,7 +439,7 @@
       "tax": "含 14% 增值税",
       "risk": "中",
       "riskNote": "需本地账单地址、IP 与礼品卡",
-      "pppex": 8.265,
+      "pppex": 9.026,
       "lat": 26.8,
       "lon": 30.8
     },
@@ -463,7 +463,7 @@
       "tax": "含 12% 增值税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 19.319,
+      "pppex": 19.382,
       "lat": 12.9,
       "lon": 121.8
     },
@@ -475,7 +475,7 @@
       "tax": "含 18% GST",
       "risk": "低",
       "riskNote": "",
-      "pppex": 20.024,
+      "pppex": 20.264,
       "lat": 21,
       "lon": 78
     },
@@ -487,7 +487,7 @@
       "tax": "含 20% 增值税",
       "risk": "中",
       "riskNote": "需本地账单地址、IP 与礼品卡",
-      "pppex": 21.055,
+      "pppex": 25.958,
       "lat": 39,
       "lon": 35.2
     },
@@ -499,7 +499,7 @@
       "tax": "含 7.5% 增值税",
       "risk": "中",
       "riskNote": "需本地账单地址、IP 与礼品卡",
-      "pppex": 218.478,
+      "pppex": 235.407,
       "lat": 9.1,
       "lon": 8.7
     },
@@ -511,7 +511,7 @@
       "tax": "含 10% 增值税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 898.117,
+      "pppex": 925.684,
       "lat": 36.5,
       "lon": 127.9
     },
@@ -523,7 +523,7 @@
       "tax": "含 16% IVA",
       "risk": "低",
       "riskNote": "",
-      "pppex": 10.426,
+      "pppex": 10.551,
       "lat": 23.6,
       "lon": -102.6
     },
@@ -535,7 +535,7 @@
       "tax": "含 19% 增值税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 0.719,
+      "pppex": 0.715,
       "lat": 51.2,
       "lon": 10.4
     },
@@ -547,7 +547,7 @@
       "tax": "含 20% 增值税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 0.643,
+      "pppex": 0.637,
       "lat": 46.6,
       "lon": 2.2
     },
@@ -559,7 +559,7 @@
       "tax": "州税 ICMS 7–25%",
       "risk": "低",
       "riskNote": "",
-      "pppex": 2.598,
+      "pppex": 2.647,
       "lat": -14.2,
       "lon": -51.9
     },
@@ -571,7 +571,7 @@
       "tax": "含 20% 增值税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 0.661,
+      "pppex": 0.655,
       "lat": 54,
       "lon": -2
     },
@@ -583,7 +583,7 @@
       "tax": "含 25% 增值税",
       "risk": "低",
       "riskNote": "",
-      "pppex": 5.728,
+      "pppex": 5.651,
       "lat": 56,
       "lon": 9.5
     },
@@ -596,7 +596,7 @@
       "risk": "low",
       "lat": -33.4,
       "lon": -70.7,
-      "pppex": 489.15
+      "pppex": 478.914
     },
     {
       "cc": "co",
@@ -607,7 +607,7 @@
       "risk": "low",
       "lat": 4.7,
       "lon": -74.1,
-      "pppex": 1596.02
+      "pppex": 1636.953
     },
     {
       "cc": "pe",
@@ -618,7 +618,7 @@
       "risk": "low",
       "lat": -12,
       "lon": -77,
-      "pppex": 1.939
+      "pppex": 1.945
     },
     {
       "cc": "es",
@@ -629,7 +629,7 @@
       "risk": "low",
       "lat": 40.4,
       "lon": -3.7,
-      "pppex": 0.598
+      "pppex": 0.6
     },
     {
       "cc": "it",
@@ -640,7 +640,7 @@
       "risk": "low",
       "lat": 41.9,
       "lon": 12.5,
-      "pppex": 0.597
+      "pppex": 0.591
     },
     {
       "cc": "nl",
@@ -651,7 +651,7 @@
       "risk": "low",
       "lat": 52.4,
       "lon": 4.9,
-      "pppex": 0.766
+      "pppex": 0.764
     },
     {
       "cc": "za",
@@ -662,7 +662,7 @@
       "risk": "low",
       "lat": -26.2,
       "lon": 28,
-      "pppex": 7.466
+      "pppex": 7.514
     },
     {
       "cc": "nz",
@@ -673,7 +673,7 @@
       "risk": "low",
       "lat": -36.8,
       "lon": 174.8,
-      "pppex": 1.483
+      "pppex": 1.479
     },
     {
       "cc": "hk",
@@ -684,7 +684,7 @@
       "risk": "low",
       "lat": 22.3,
       "lon": 114.2,
-      "pppex": 5.47
+      "pppex": 5.406
     }
   ],
   "products": {
@@ -730,7 +730,7 @@
           "max5x": 127.15,
           "max20x": 254.29,
           "play": "¥3,400 - ¥119,000",
-          "ppp": 31.87
+          "ppp": 32.24
         },
         "pk": {
           "pro": 17.69,
@@ -739,7 +739,7 @@
           "max5x": 126,
           "max20x": 252.36,
           "play": "Rs 4,900.00 - Rs 192,000.00",
-          "ppp": 70.15
+          "ppp": 66.05
         },
         "ca": {
           "pro": 19.7,
@@ -757,7 +757,7 @@
           "max5x": 124.99,
           "max20x": 249.99,
           "play": "ARS 29,900.00 - ARS 1,150,000.00",
-          "ppp": 45.26
+          "ppp": 38.78
         },
         "eg": {
           "pro": 19.24,
@@ -766,7 +766,7 @@
           "max5x": 134.7,
           "max20x": 250.16,
           "play": "EGP 1,099.99 - EGP 41,999.99",
-          "ppp": 120.99
+          "ppp": 110.79
         },
         "au": {
           "pro": 20.86,
@@ -784,7 +784,7 @@
           "max5x": 127.32,
           "max20x": 238.87,
           "play": "₱1,300.00 - ₱49,000.00",
-          "ppp": 66.77
+          "ppp": 66.56
         },
         "in": {
           "pro": 20.82,
@@ -793,7 +793,7 @@
           "max5x": 134.38,
           "max20x": 259.38,
           "play": "₹1,999.00 - ₹77,000.00",
-          "ppp": 99.83
+          "ppp": 98.65
         },
         "tr": {
           "pro": 20.39,
@@ -802,7 +802,7 @@
           "max5x": 142.72,
           "max20x": 265.04,
           "play": "TRY 999.99 - TRY 41,999.99",
-          "ppp": 47.49
+          "ppp": 38.52
         },
         "ng": {
           "pro": 22.5,
@@ -811,7 +811,7 @@
           "max5x": 150.45,
           "max20x": 300.98,
           "play": "₦29,900.00 - ₦1,050,000.00",
-          "ppp": 136.86
+          "ppp": 127.01
         },
         "kr": {
           "pro": null,
@@ -829,7 +829,7 @@
           "max5x": 138.24,
           "max20x": 276.53,
           "play": "MX$399.00 - MX$15,999.00",
-          "ppp": 38.27
+          "ppp": 37.82
         },
         "de": {
           "pro": 24.95,
@@ -838,7 +838,7 @@
           "max5x": 170.09,
           "max20x": 340.2,
           "play": "€22.00 - €770.00",
-          "ppp": 30.6
+          "ppp": 30.77
         },
         "fr": {
           "pro": 24.95,
@@ -847,7 +847,7 @@
           "max5x": 170.09,
           "max20x": 340.2,
           "play": "€22.00 - €770.00",
-          "ppp": 34.21
+          "ppp": 34.54
         },
         "br": {
           "pro": 24.98,
@@ -856,7 +856,7 @@
           "max5x": 153.82,
           "max20x": 288.42,
           "play": "R$110.00 - R$3,999.90",
-          "ppp": 50
+          "ppp": 49.07
         },
         "gb": {
           "pro": 26.53,
@@ -865,7 +865,7 @@
           "max5x": 159.18,
           "max20x": 331.64,
           "play": "£18.00 - £630.00",
-          "ppp": 30.26
+          "ppp": 30.53
         },
         "dk": {
           "pro": 27.18,
@@ -874,7 +874,7 @@
           "max5x": 151.68,
           "max20x": 303.52,
           "play": "159,99 kr. - 6.299,00 kr.",
-          "ppp": 31.25
+          "ppp": 31.68
         }
       },
       "store": {
@@ -933,7 +933,7 @@
           "localAmount": 3000,
           "go": 8.9,
           "pro": 106.8,
-          "ppp": 31.87
+          "ppp": 32.24
         },
         "pk": {
           "play": "Rs 1,400.00 - Rs 139,999.00",
@@ -942,7 +942,7 @@
           "local": "Rs 4,900.00",
           "localAmount": 4900,
           "pro": 101.09,
-          "ppp": 70.15
+          "ppp": 66.05
         },
         "ca": {
           "play": "$7.00 - $679.99",
@@ -960,7 +960,7 @@
           "local": "EGP 999.99",
           "localAmount": 999.99,
           "pro": 103.91,
-          "ppp": 120.99
+          "ppp": 110.79
         },
         "au": {
           "play": "$8.29 - $769.99",
@@ -978,7 +978,7 @@
           "local": "₱ 999.00",
           "localAmount": 999,
           "pro": 103.42,
-          "ppp": 51.71
+          "ppp": 51.54
         },
         "in": {
           "play": "₹399.00 - ₹52,900.00",
@@ -987,7 +987,7 @@
           "local": "₹ 1,999",
           "localAmount": 1999,
           "pro": 111.45,
-          "ppp": 99.83
+          "ppp": 98.65
         },
         "tr": {
           "play": "TRY 249.99 - TRY 26,499.00",
@@ -996,7 +996,7 @@
           "localAmount": 999.99,
           "go": 5.1,
           "pro": 108.06,
-          "ppp": 47.49
+          "ppp": 38.52
         },
         "ng": {
           "play": "₦7,000.00 - ₦699,900.00",
@@ -1005,7 +1005,7 @@
           "localAmount": 31500,
           "go": 5.19,
           "pro": 109.06,
-          "ppp": 144.18
+          "ppp": 133.81
         },
         "kr": {
           "play": "₩8,000 - ₩310,000"
@@ -1017,7 +1017,7 @@
           "localAmount": 399,
           "go": 7.14,
           "pro": 110.02,
-          "ppp": 38.27
+          "ppp": 37.82
         },
         "de": {
           "play": "€5.00 - €509.99",
@@ -1026,7 +1026,7 @@
           "localAmount": 22.99,
           "go": 9.06,
           "pro": 116.79,
-          "ppp": 31.97
+          "ppp": 32.15
         },
         "fr": {
           "play": "€5.00 - €509.99",
@@ -1035,7 +1035,7 @@
           "localAmount": 22.99,
           "go": 9.06,
           "pro": 116.79,
-          "ppp": 35.75
+          "ppp": 36.09
         },
         "br": {
           "play": "R$27.50 - R$2,599.90",
@@ -1044,7 +1044,7 @@
           "localAmount": 99.9,
           "go": 7.67,
           "pro": 100.93,
-          "ppp": 38.45
+          "ppp": 37.74
         },
         "gb": {
           "play": "£5.00 - £444.99",
@@ -1053,7 +1053,7 @@
           "localAmount": 19.99,
           "go": 9.27,
           "pro": 117.94,
-          "ppp": 30.24
+          "ppp": 30.52
         },
         "dk": {
           "play": "41,00 kr. - 3.899,00 kr.",
@@ -1062,7 +1062,7 @@
           "localAmount": 179,
           "go": 9.72,
           "pro": 119.8,
-          "ppp": 31.25
+          "ppp": 31.68
         },
         "ar": {
           "plus": 19.99,
@@ -1070,7 +1070,7 @@
           "localAmount": 19.99,
           "go": 5.99,
           "pro": 100,
-          "ppp": 45.23,
+          "ppp": 38.76,
           "play": "ARS 7,825.00 - ARS 747,500.00"
         }
       },
@@ -1124,7 +1124,7 @@
           "local": "¥5,000",
           "localAmount": 5000,
           "heavy": 317.87,
-          "ppp": 53.11
+          "ppp": 53.73
         },
         "pk": {
           "play": "Rs 1,400.00 - Rs 720,000.00",
@@ -1132,7 +1132,7 @@
           "local": "Rs 7,900.00",
           "localAmount": 7900,
           "heavy": 288.46,
-          "ppp": 113.09
+          "ppp": 106.49
         },
         "ca": {
           "play": "$6.99 - $3,599.90",
@@ -1148,7 +1148,7 @@
           "local": "EGP 1,499.99",
           "localAmount": 1499.99,
           "heavy": 288.65,
-          "ppp": 181.49
+          "ppp": 166.19
         },
         "au": {
           "play": "$7.99 - $3,599.90",
@@ -1164,7 +1164,7 @@
           "local": "₱ 1,790.00",
           "localAmount": 1790,
           "heavy": 238.87,
-          "ppp": 92.65
+          "ppp": 92.35
         },
         "in": {
           "play": "₹550.00 - ₹1,41,800.00",
@@ -1172,7 +1172,7 @@
           "local": "₹ 2,900",
           "localAmount": 2900,
           "heavy": 311.47,
-          "ppp": 144.83
+          "ppp": 143.11
         },
         "tr": {
           "play": "TRY 279.99 - TRY 124,999.90",
@@ -1180,7 +1180,7 @@
           "local": "₺1.299,99",
           "localAmount": 1299.99,
           "heavy": 265.04,
-          "ppp": 61.74
+          "ppp": 50.08
         },
         "ng": {
           "play": "₦7,420.00 - ₦3,499,000.00",
@@ -1188,7 +1188,7 @@
           "local": "₦ 49,900.00",
           "localAmount": 49900,
           "heavy": 376.25,
-          "ppp": 228.4
+          "ppp": 211.97
         },
         "kr": {
           "play": "₩8,500 - ₩480,000"
@@ -1199,7 +1199,7 @@
           "local": "$599.00",
           "localAmount": 599,
           "heavy": 331.84,
-          "ppp": 57.45
+          "ppp": 56.77
         },
         "de": {
           "play": "€4.99 - €2,200.00",
@@ -1207,7 +1207,7 @@
           "local": "35,00 €",
           "localAmount": 35,
           "heavy": 395.78,
-          "ppp": 48.68
+          "ppp": 48.95
         },
         "fr": {
           "play": "€5.49 - €2,200.00",
@@ -1215,7 +1215,7 @@
           "local": "35,00 €",
           "localAmount": 35,
           "heavy": 395.78,
-          "ppp": 54.43
+          "ppp": 54.95
         },
         "br": {
           "play": "R$25.99 - R$12,999.00",
@@ -1223,7 +1223,7 @@
           "local": "R$ 149,90",
           "localAmount": 149.9,
           "heavy": 384.57,
-          "ppp": 57.7
+          "ppp": 56.63
         },
         "gb": {
           "play": "£4.49 - £1,950.00",
@@ -1231,7 +1231,7 @@
           "local": "£30.00",
           "localAmount": 30,
           "heavy": 397.98,
-          "ppp": 45.39
+          "ppp": 45.8
         },
         "dk": {
           "play": "41,00 kr. - 16.790,00 kr.",
@@ -1239,14 +1239,14 @@
           "local": "249,00 kr",
           "localAmount": 249,
           "heavy": 379.43,
-          "ppp": 43.47
+          "ppp": 44.06
         },
         "ar": {
           "supergrok": 30,
           "local": "USD 30.00",
           "localAmount": 30,
           "heavy": 300,
-          "ppp": 67.88,
+          "ppp": 58.17,
           "play": "ARS 7,475.00 - ARS 3,900,000.00"
         }
       },
@@ -1389,7 +1389,7 @@
           "local": "¥3,000",
           "localAmount": 3000,
           "max": 190.72,
-          "ppp": 31.87
+          "ppp": 32.24
         },
         "pk": {
           "play": "Rs 1,400.00 - Rs 559,700.00",
@@ -1397,7 +1397,7 @@
           "local": "Rs 4,900.00",
           "localAmount": 4900,
           "max": 180.15,
-          "ppp": 70.15
+          "ppp": 66.05
         },
         "ca": {
           "play": "$6.99 - $2,749.99",
@@ -1413,7 +1413,7 @@
           "local": "EGP 999.99",
           "localAmount": 999.99,
           "max": 192.43,
-          "ppp": 120.99
+          "ppp": 110.79
         },
         "au": {
           "play": "$7.99 - $3,149.99",
@@ -1429,7 +1429,7 @@
           "local": "₱ 1,290.00",
           "localAmount": 1290,
           "max": 207,
-          "ppp": 66.77
+          "ppp": 66.56
         },
         "in": {
           "play": "₹550.00 - ₹28,000.00",
@@ -1437,7 +1437,7 @@
           "local": "₹ 1,999",
           "localAmount": 1999,
           "max": 207.3,
-          "ppp": 99.83
+          "ppp": 98.65
         },
         "tr": {
           "play": "TRY 264.99 - TRY 104,339.99",
@@ -1445,14 +1445,14 @@
           "local": "₺999,99",
           "localAmount": 999.99,
           "max": 203.88,
-          "ppp": 47.49
+          "ppp": 38.52
         },
         "ng": {
           "play": "₦7,430.00 - ₦2,982,000.00",
           "pro": 22.5,
           "local": "₦ 29,900.00",
           "localAmount": 29900,
-          "ppp": 136.86,
+          "ppp": 127.01,
           "max": 225.72
         },
         "kr": {
@@ -1464,7 +1464,7 @@
           "local": "$399.00",
           "localAmount": 399,
           "max": 221.21,
-          "ppp": 38.27
+          "ppp": 37.82
         },
         "de": {
           "play": "€4.99 - €1,999.99",
@@ -1472,7 +1472,7 @@
           "local": "22,00 €",
           "localAmount": 22,
           "max": 259.69,
-          "ppp": 30.6
+          "ppp": 30.77
         },
         "fr": {
           "play": "€4.99 - €2,049.99",
@@ -1480,7 +1480,7 @@
           "local": "22,00 €",
           "localAmount": 22,
           "max": 259.69,
-          "ppp": 34.21
+          "ppp": 34.54
         },
         "br": {
           "play": "R$25.99 - R$10,449.99",
@@ -1488,7 +1488,7 @@
           "local": "R$ 129,90",
           "localAmount": 129.9,
           "max": 249.96,
-          "ppp": 50
+          "ppp": 49.07
         },
         "gb": {
           "play": "£4.49 - £1,749.99",
@@ -1496,7 +1496,7 @@
           "local": "£20.00",
           "localAmount": 20,
           "max": 265.32,
-          "ppp": 30.26
+          "ppp": 30.53
         },
         "dk": {
           "play": "41,00 kr. - 15.799,00 kr.",
@@ -1504,14 +1504,14 @@
           "local": "179,00 kr",
           "localAmount": 179,
           "max": 273.15,
-          "ppp": 31.25
+          "ppp": 31.68
         },
         "ar": {
           "pro": 20,
           "local": "USD 20.00",
           "localAmount": 20,
           "max": 200,
-          "ppp": 45.26,
+          "ppp": 38.78,
           "play": "ARS 7,475.00 - ARS 2,990,000.00"
         }
       }
@@ -1553,14 +1553,14 @@
           "pro": 19.71,
           "local": "¥3,200",
           "localAmount": 3200,
-          "ppp": 33.99
+          "ppp": 34.39
         },
         "pk": {
           "play": "Rs 2,299 - Rs 55,999",
           "pro": 20.15,
           "local": "Rs 5,600.00",
           "localAmount": 5600,
-          "ppp": 80.17
+          "ppp": 75.49
         },
         "ca": {
           "play": "$11.50 - $270.00",
@@ -1574,7 +1574,7 @@
           "pro": 13.85,
           "local": "EGP 700.00",
           "localAmount": 700,
-          "ppp": 84.69
+          "ppp": 77.55
         },
         "au": {
           "play": "$16.00 - $329.00",
@@ -1588,28 +1588,28 @@
           "pro": 21.09,
           "local": "₱ 1,300.00",
           "localAmount": 1300,
-          "ppp": 67.29
+          "ppp": 67.07
         },
         "in": {
           "play": "₹689.00 - ₹19,999.00",
           "pro": 20.75,
           "local": "₹ 2,000",
           "localAmount": 2000,
-          "ppp": 99.88
+          "ppp": 98.7
         },
         "tr": {
           "play": "TRY 329.99 - TRY 7,199.99",
           "pro": 15.29,
           "local": "₺719,99",
           "localAmount": 719.99,
-          "ppp": 34.2
+          "ppp": 27.74
         },
         "ng": {
           "play": "₦7,200.00 - ₦169,900.00",
           "pro": 12.32,
           "local": "₦ 17,000.00",
           "localAmount": 17000,
-          "ppp": 77.81
+          "ppp": 72.22
         },
         "kr": {
           "play": "₩12,500 - ₩290,000"
@@ -1619,48 +1619,48 @@
           "pro": 20.09,
           "local": "$350.00",
           "localAmount": 350,
-          "ppp": 33.57
+          "ppp": 33.17
         },
         "de": {
           "play": "€10.00 - €219.00",
           "pro": 25.19,
           "local": "22,00 €",
           "localAmount": 22,
-          "ppp": 30.6
+          "ppp": 30.77
         },
         "fr": {
           "play": "€10.00 - €219.00",
           "pro": 25.19,
           "local": "22,00 €",
           "localAmount": 22,
-          "ppp": 34.21
+          "ppp": 34.54
         },
         "br": {
           "play": "R$51.00 - R$1,089.00",
           "pro": 21.62,
           "local": "R$ 109,90",
           "localAmount": 109.9,
-          "ppp": 42.3
+          "ppp": 41.52
         },
         "gb": {
           "play": "£8.49 - £189.99",
           "pro": 25.62,
           "local": "£19.00",
           "localAmount": 19,
-          "ppp": 28.74
+          "ppp": 29.01
         },
         "dk": {
           "play": "78,99 kr. - 1.689,00 kr.",
           "pro": 25.93,
           "local": "169,00 kr",
           "localAmount": 169,
-          "ppp": 29.5
+          "ppp": 29.91
         },
         "ar": {
           "pro": 20,
           "local": "USD 20.00",
           "localAmount": 20,
-          "ppp": 45.26
+          "ppp": 38.78
         }
       }
     },
@@ -1701,14 +1701,14 @@
           "pro": 13.86,
           "local": "¥2,180",
           "localAmount": 2180,
-          "ppp": 23.16
+          "ppp": 23.43
         },
         "pk": {
           "play": "Rs 12.00 - Rs 249,900.00",
           "pro": 7.94,
           "local": "Rs 2,200.00",
           "localAmount": 2200,
-          "ppp": 31.49
+          "ppp": 29.66
         },
         "ca": {
           "play": "$0.39 - $1,299.99",
@@ -1722,7 +1722,7 @@
           "pro": 9.62,
           "local": "EGP 499.99",
           "localAmount": 499.99,
-          "ppp": 60.49
+          "ppp": 55.39
         },
         "au": {
           "play": "$0.49 - $1,299.99",
@@ -1736,21 +1736,21 @@
           "pro": 7.65,
           "local": "₱ 480.00",
           "localAmount": 480,
-          "ppp": 24.85
+          "ppp": 24.77
         },
         "tr": {
           "play": "TRY 4.99 - TRY 41,999.99",
           "pro": 8.15,
           "local": "₺399,99",
           "localAmount": 399.99,
-          "ppp": 19
+          "ppp": 15.41
         },
         "ng": {
           "play": "₦30.00 - ₦1,249,000.00",
           "pro": 11.21,
           "local": "₦ 14,900.00",
           "localAmount": 14900,
-          "ppp": 68.2
+          "ppp": 63.29
         },
         "kr": {
           "play": "₩80 - ₩670,000"
@@ -1760,48 +1760,48 @@
           "pro": 18.25,
           "local": "$330.00",
           "localAmount": 330,
-          "ppp": 31.65
+          "ppp": 31.28
         },
         "de": {
           "play": "€0.29 - €779.00",
           "pro": 27.21,
           "local": "23,99 €",
           "localAmount": 23.99,
-          "ppp": 33.37
+          "ppp": 33.55
         },
         "fr": {
           "play": "€0.29 - €779.00",
           "pro": 27.21,
           "local": "23,99 €",
           "localAmount": 23.99,
-          "ppp": 37.31
+          "ppp": 37.66
         },
         "br": {
           "play": "R$0.90 - R$4,699.90",
           "pro": 12.67,
           "local": "R$ 65,90",
           "localAmount": 65.9,
-          "ppp": 25.37
+          "ppp": 24.9
         },
         "gb": {
           "play": "£0.29 - £700.00",
           "pro": 29.17,
           "local": "£21.99",
           "localAmount": 21.99,
-          "ppp": 33.27
+          "ppp": 33.57
         },
         "dk": {
           "play": "2,00 kr. - 6.999,00 kr.",
           "pro": 34.77,
           "local": "229,00 kr",
           "localAmount": 229,
-          "ppp": 39.98
+          "ppp": 40.52
         },
         "ar": {
           "pro": 6.99,
           "local": "USD 6.99",
           "localAmount": 6.99,
-          "ppp": 15.82,
+          "ppp": 13.55,
           "play": "ARS 1,465.10 - ARS 1,459,000.00"
         }
       }
@@ -1937,7 +1937,7 @@
           "pro": 9.54,
           "local": "¥1,500",
           "localAmount": 1500,
-          "ppp": 15.93,
+          "ppp": 16.12,
           "premier": 31.79
         },
         "pk": {
@@ -1945,7 +1945,7 @@
           "pro": 10.47,
           "local": "Rs 2,900.00",
           "localAmount": 2900,
-          "ppp": 41.51,
+          "ppp": 39.09,
           "premier": 28.52
         },
         "ca": {
@@ -1961,7 +1961,7 @@
           "pro": 9.62,
           "local": "EGP 499.99",
           "localAmount": 499.99,
-          "ppp": 60.49,
+          "ppp": 55.39,
           "premier": 28.87
         },
         "au": {
@@ -1977,7 +1977,7 @@
           "pro": 9.55,
           "local": "₱ 599.00",
           "localAmount": 599,
-          "ppp": 31.01,
+          "ppp": 30.9,
           "premier": 31.71
         },
         "in": {
@@ -1985,7 +1985,7 @@
           "pro": 10.41,
           "local": "₹ 999",
           "localAmount": 999,
-          "ppp": 49.89,
+          "ppp": 49.3,
           "premier": 31.24
         },
         "tr": {
@@ -1993,7 +1993,7 @@
           "pro": 10.19,
           "local": "₺499,99",
           "localAmount": 499.99,
-          "ppp": 23.75,
+          "ppp": 19.26,
           "premier": 30.58
         },
         "ng": {
@@ -2001,7 +2001,7 @@
           "pro": 11.21,
           "local": "₦ 14,900.00",
           "localAmount": 14900,
-          "ppp": 68.2,
+          "ppp": 63.29,
           "premier": 37.56
         },
         "kr": {
@@ -2012,7 +2012,7 @@
           "pro": 11.01,
           "local": "$199.00",
           "localAmount": 199,
-          "ppp": 19.09,
+          "ppp": 18.86,
           "premier": 33.13
         },
         "de": {
@@ -2020,7 +2020,7 @@
           "pro": 11.34,
           "local": "10,00 €",
           "localAmount": 10,
-          "ppp": 13.91,
+          "ppp": 13.99,
           "premier": 39.69
         },
         "fr": {
@@ -2028,7 +2028,7 @@
           "pro": 11.34,
           "local": "10,00 €",
           "localAmount": 10,
-          "ppp": 15.55,
+          "ppp": 15.7,
           "premier": 39.69
         },
         "br": {
@@ -2036,7 +2036,7 @@
           "pro": 11.52,
           "local": "R$ 59,90",
           "localAmount": 59.9,
-          "ppp": 23.06,
+          "ppp": 22.63,
           "premier": 38.44
         },
         "gb": {
@@ -2044,7 +2044,7 @@
           "pro": 13.27,
           "local": "£10.00",
           "localAmount": 10,
-          "ppp": 15.13,
+          "ppp": 15.27,
           "premier": 39.8
         },
         "dk": {
@@ -2052,14 +2052,14 @@
           "pro": 13.51,
           "local": "89,00 kr",
           "localAmount": 89,
-          "ppp": 15.54,
+          "ppp": 15.75,
           "premier": 37.81
         },
         "ar": {
           "pro": 10,
           "local": "USD 10.00",
           "localAmount": 10,
-          "ppp": 22.63,
+          "ppp": 19.39,
           "premier": 30,
           "play": "ARS 4,470.05 - ARS 1,076,400.00"
         }
@@ -2123,14 +2123,14 @@
           "standard": 1.27,
           "local": "¥200",
           "localAmount": 200,
-          "ppp": 2.12
+          "ppp": 2.15
         },
         "pk": {
           "play": "Rs 160.00 - Rs 1,072,900.00",
           "standard": 1.08,
           "local": "Rs 300.00",
           "localAmount": 300,
-          "ppp": 4.29
+          "ppp": 4.04
         },
         "ca": {
           "play": "$0.79 - $5,369.99",
@@ -2144,7 +2144,7 @@
           "standard": 1.54,
           "local": "EGP 79.99",
           "localAmount": 79.99,
-          "ppp": 9.68
+          "ppp": 8.86
         },
         "au": {
           "play": "$0.89 - $5,949.99",
@@ -2158,28 +2158,28 @@
           "standard": 1.58,
           "local": "₱ 99.00",
           "localAmount": 99,
-          "ppp": 5.12
+          "ppp": 5.11
         },
         "in": {
           "play": "₹65.00 - ₹4,36,400.00",
           "standard": 1.55,
           "local": "₹ 149",
           "localAmount": 149,
-          "ppp": 7.44
+          "ppp": 7.35
         },
         "tr": {
           "play": "TRY 31.99 - TRY 222,329.99",
           "standard": 1.63,
           "local": "₺79,99",
           "localAmount": 79.99,
-          "ppp": 3.8
+          "ppp": 3.08
         },
         "ng": {
           "play": "₦870.00 - ₦5,599,000.00",
           "standard": 1.43,
           "local": "₦ 1,900.00",
           "localAmount": 1900,
-          "ppp": 8.7
+          "ppp": 8.07
         },
         "kr": {
           "play": "₩1,000 - ₩590,000"
@@ -2189,7 +2189,7 @@
           "standard": 1.6,
           "local": "$29.00",
           "localAmount": 29,
-          "ppp": 2.78
+          "ppp": 2.75
         },
         "de": {
           "play": "€0.59 - €3,949.99",
@@ -2203,34 +2203,34 @@
           "standard": 1.12,
           "local": "0,99 €",
           "localAmount": 0.99,
-          "ppp": 1.54
+          "ppp": 1.55
         },
         "br": {
           "play": "R$2.89 - R$20,049.99",
           "standard": 1.52,
           "local": "R$ 7,90",
           "localAmount": 7.9,
-          "ppp": 3.04
+          "ppp": 2.98
         },
         "gb": {
           "play": "£0.49 - £3,429.99",
           "standard": 1.31,
           "local": "£0.99",
           "localAmount": 0.99,
-          "ppp": 1.5
+          "ppp": 1.51
         },
         "dk": {
           "play": "5,00 kr. - 30.949,00 kr.",
           "standard": 1.37,
           "local": "9,00 kr",
           "localAmount": 9,
-          "ppp": 1.57
+          "ppp": 1.59
         },
         "ar": {
           "standard": 1.19,
           "local": "USD 1.19",
           "localAmount": 1.19,
-          "ppp": 2.69,
+          "ppp": 2.31,
           "play": "ARS 882.05 - ARS 5,776,665.05"
         }
       }
@@ -2319,14 +2319,14 @@
           "pro": 19.07,
           "local": "¥3,000",
           "localAmount": 3000,
-          "ppp": 31.87
+          "ppp": 32.24
         },
         "pk": {
           "play": "Rs 5,300.00 - Rs 104,600.00",
           "pro": 17.69,
           "local": "Rs 4,900.00",
           "localAmount": 4900,
-          "ppp": 70.15
+          "ppp": 66.05
         },
         "ca": {
           "play": "$25.99 - $549.99",
@@ -2340,7 +2340,7 @@
           "pro": 19.24,
           "local": "EGP 999.99",
           "localAmount": 999.99,
-          "ppp": 120.99
+          "ppp": 110.79
         },
         "au": {
           "play": "$29.99 - $599.99",
@@ -2354,28 +2354,28 @@
           "pro": 18.96,
           "local": "₱ 1,190.00",
           "localAmount": 1190,
-          "ppp": 61.6
+          "ppp": 61.4
         },
         "in": {
           "play": "₹2,000.00 - ₹42,000.00",
           "pro": 20.82,
           "local": "₹ 1,999",
           "localAmount": 1999,
-          "ppp": 99.83
+          "ppp": 98.65
         },
         "tr": {
           "play": "TRY 949.99 - TRY 20,979.99",
           "pro": 20.39,
           "local": "₺999,99",
           "localAmount": 999.99,
-          "ppp": 47.49
+          "ppp": 38.52
         },
         "ng": {
           "play": "₦28,000.00 - ₦569,500.00",
           "pro": 22.5,
           "local": "₦ 29,900.00",
           "localAmount": 29900,
-          "ppp": 136.86
+          "ppp": 127.01
         },
         "kr": {
           "play": "₩30,000 - ₩600,000"
@@ -2385,48 +2385,48 @@
           "pro": 22.07,
           "local": "$399.00",
           "localAmount": 399,
-          "ppp": 38.27
+          "ppp": 37.82
         },
         "de": {
           "play": "€18.99 - €384.99",
           "pro": 24.95,
           "local": "22,00 €",
           "localAmount": 22,
-          "ppp": 30.6
+          "ppp": 30.77
         },
         "fr": {
           "play": "€19.99 - €389.99",
           "pro": 24.95,
           "local": "22,00 €",
           "localAmount": 22,
-          "ppp": 34.21
+          "ppp": 34.54
         },
         "br": {
           "play": "R$96.99 - R$1,999.99",
           "pro": 23.06,
           "local": "R$ 119,90",
           "localAmount": 119.9,
-          "ppp": 46.15
+          "ppp": 45.3
         },
         "gb": {
           "play": "£16.99 - £334.99",
           "pro": 25.21,
           "local": "£19.00",
           "localAmount": 19,
-          "ppp": 28.74
+          "ppp": 29.01
         },
         "dk": {
           "play": "155,00 kr. - 3.049,00 kr.",
           "pro": 27.18,
           "local": "179,00 kr",
           "localAmount": 179,
-          "ppp": 31.25
+          "ppp": 31.68
         },
         "ar": {
           "pro": 19,
           "local": "USD 19.00",
           "localAmount": 19,
-          "ppp": 42.99,
+          "ppp": 36.84,
           "play": "ARS 28,405.00 - ARS 556,140.00"
         }
       }
@@ -2559,14 +2559,14 @@
           "premium": 38.14,
           "local": "¥6,000",
           "localAmount": 6000,
-          "ppp": 63.73
+          "ppp": 64.48
         },
         "pk": {
           "play": "Rs 2,650.00 - Rs 208,300.00",
           "premium": 35.74,
           "local": "Rs 9,900.00",
           "localAmount": 9900,
-          "ppp": 141.72
+          "ppp": 133.45
         },
         "ca": {
           "play": "$12.99 - $1,049.99",
@@ -2580,7 +2580,7 @@
           "premium": 23.09,
           "local": "EGP 1,199.99",
           "localAmount": 1199.99,
-          "ppp": 145.19
+          "ppp": 132.95
         },
         "au": {
           "play": "$13.99 - $1,049.99",
@@ -2594,28 +2594,28 @@
           "premium": 36.49,
           "local": "₱ 2,290.00",
           "localAmount": 2290,
-          "ppp": 118.54
+          "ppp": 118.15
         },
         "in": {
           "play": "₹950.00 - ₹84,000.00",
           "premium": 41.66,
           "local": "₹ 3,999",
           "localAmount": 3999,
-          "ppp": 199.71
+          "ppp": 197.35
         },
         "tr": {
           "play": "TRY 464.99 - TRY 40,800.00",
           "premium": 20.39,
           "local": "₺999,99",
           "localAmount": 999.99,
-          "ppp": 47.49
+          "ppp": 38.52
         },
         "ng": {
           "play": "₦15,000.00 - ₦1,088,500.00",
           "premium": 14.98,
           "local": "₦ 19,900.00",
           "localAmount": 19900,
-          "ppp": 91.08
+          "ppp": 84.53
         },
         "kr": {
           "play": "₩14,000 - ₩590,000"
@@ -2625,48 +2625,48 @@
           "premium": 49.73,
           "local": "$899.00",
           "localAmount": 899,
-          "ppp": 86.23
+          "ppp": 85.21
         },
         "de": {
           "play": "€9.49 - €749.99",
           "premium": 51.02,
           "local": "44,99 €",
           "localAmount": 44.99,
-          "ppp": 62.57
+          "ppp": 62.92
         },
         "fr": {
           "play": "€9.49 - €749.99",
           "premium": 51.02,
           "local": "44,99 €",
           "localAmount": 44.99,
-          "ppp": 69.97
+          "ppp": 70.63
         },
         "br": {
           "play": "R$49.99 - R$3,899.99",
           "premium": 38.44,
           "local": "R$ 199,90",
           "localAmount": 199.9,
-          "ppp": 76.94
+          "ppp": 75.52
         },
         "gb": {
           "play": "£7.99 - £649.99",
           "premium": 53.05,
           "local": "£39.99",
           "localAmount": 39.99,
-          "ppp": 60.5
+          "ppp": 61.05
         },
         "dk": {
           "play": "75,00 kr. - 5.999,00 kr.",
           "premium": 52.99,
           "local": "349,00 kr",
           "localAmount": 349,
-          "ppp": 60.93
+          "ppp": 61.76
         },
         "ar": {
           "premium": 39.99,
           "local": "USD 39.99",
           "localAmount": 39.99,
-          "ppp": 90.49,
+          "ppp": 77.54,
           "play": "ARS 13,679.25 - ARS 1,121,235.05"
         }
       }
@@ -2713,14 +2713,14 @@
           "pro": 38.14,
           "local": "¥6,000",
           "localAmount": 6000,
-          "ppp": 63.73
+          "ppp": 64.48
         },
         "pk": {
           "play": "Rs 2,800.00 - Rs 1,394,600.00",
           "pro": 17.69,
           "local": "Rs 4,900.00",
           "localAmount": 4900,
-          "ppp": 70.15
+          "ppp": 66.05
         },
         "ca": {
           "play": "$13.99 - $7,099.99",
@@ -2734,7 +2734,7 @@
           "pro": 19.24,
           "local": "EGP 999.99",
           "localAmount": 999.99,
-          "ppp": 120.99
+          "ppp": 110.79
         },
         "au": {
           "play": "$15.99 - $7,849.99",
@@ -2748,28 +2748,28 @@
           "pro": 20.56,
           "local": "₱ 1,290.00",
           "localAmount": 1290,
-          "ppp": 66.77
+          "ppp": 66.56
         },
         "in": {
           "play": "₹1,100.00 - ₹5,60,800.00",
           "pro": 20.82,
           "local": "₹ 1,999",
           "localAmount": 1999,
-          "ppp": 99.83
+          "ppp": 98.65
         },
         "tr": {
           "play": "TRY 589.99 - TRY 296,349.99",
           "pro": 40.78,
           "local": "₺1.999,99",
           "localAmount": 1999.99,
-          "ppp": 94.99
+          "ppp": 77.05
         },
         "ng": {
           "play": "₦14,500.00 - ₦7,162,000.00",
           "pro": 22.5,
           "local": "₦ 29,900.00",
           "localAmount": 29900,
-          "ppp": 136.86
+          "ppp": 127.01
         },
         "kr": {
           "play": "₩15,000 - ₩570,000"
@@ -2779,48 +2779,48 @@
           "pro": 49.73,
           "local": "$899.00",
           "localAmount": 899,
-          "ppp": 86.23
+          "ppp": 85.21
         },
         "de": {
           "play": "€10.99 - €5,299.99",
           "pro": 51.02,
           "local": "44,99 €",
           "localAmount": 44.99,
-          "ppp": 62.57
+          "ppp": 62.92
         },
         "fr": {
           "play": "€10.99 - €5,349.99",
           "pro": 51.02,
           "local": "44,99 €",
           "localAmount": 44.99,
-          "ppp": 69.97
+          "ppp": 70.63
         },
         "br": {
           "play": "R$49.99 - R$25,149.99",
           "pro": 48.05,
           "local": "R$ 249,90",
           "localAmount": 249.9,
-          "ppp": 96.19
+          "ppp": 94.41
         },
         "gb": {
           "play": "£8.99 - £4,499.99",
           "pro": 53.05,
           "local": "£39.99",
           "localAmount": 39.99,
-          "ppp": 60.5
+          "ppp": 61.05
         },
         "dk": {
           "play": "85,00 kr. - 41.749,00 kr.",
           "pro": 52.99,
           "local": "349,00 kr",
           "localAmount": 349,
-          "ppp": 60.93
+          "ppp": 61.76
         },
         "ar": {
           "pro": 39.99,
           "local": "USD 39.99",
           "localAmount": 39.99,
-          "ppp": 90.49,
+          "ppp": 77.54,
           "play": "ARS 15,100.00 - ARS 7,567,000.00"
         }
       }
@@ -2903,7 +2903,7 @@
           "local": "¥1,680",
           "localAmount": 1680,
           "family": 18.44,
-          "ppp": 17.85
+          "ppp": 18.05
         },
         "pk": {
           "play": "Rs 10.00 - Rs 279,000.00",
@@ -2911,7 +2911,7 @@
           "local": "Rs 649.00",
           "localAmount": 649,
           "family": 4.33,
-          "ppp": 9.29
+          "ppp": 8.75
         },
         "ca": {
           "play": "$0.10 - $1,380.00",
@@ -2927,7 +2927,7 @@
           "local": "EGP 114.99",
           "localAmount": 114.99,
           "family": 4.04,
-          "ppp": 13.91
+          "ppp": 12.74
         },
         "au": {
           "play": "$0.10 - $1,550.00",
@@ -2943,7 +2943,7 @@
           "local": "₱ 249.00",
           "localAmount": 249,
           "family": 7.79,
-          "ppp": 12.89
+          "ppp": 12.85
         },
         "in": {
           "play": "₹4.00 - ₹84,000.00",
@@ -2951,7 +2951,7 @@
           "local": "₹ 195",
           "localAmount": 195,
           "family": 4.05,
-          "ppp": 9.74
+          "ppp": 9.62
         },
         "tr": {
           "play": "TRY 0.59 - TRY 51,100.00",
@@ -2959,7 +2959,7 @@
           "local": "₺159,99",
           "localAmount": 159.99,
           "family": 6.52,
-          "ppp": 7.6
+          "ppp": 6.16
         },
         "ng": {
           "play": "₦25.00 - ₦1,490,000.00",
@@ -2967,7 +2967,7 @@
           "local": "₦ 2,200.00",
           "localAmount": 2200,
           "family": 2.71,
-          "ppp": 10.07
+          "ppp": 9.35
         },
         "kr": {
           "play": "₩70 - ₩700,000"
@@ -2978,7 +2978,7 @@
           "local": "$209.00",
           "localAmount": 209,
           "family": 23.18,
-          "ppp": 20.05
+          "ppp": 19.81
         },
         "de": {
           "play": "€0.05 - €940.00",
@@ -2986,7 +2986,7 @@
           "local": "19,99 €",
           "localAmount": 19.99,
           "family": 41.95,
-          "ppp": 27.8
+          "ppp": 27.96
         },
         "fr": {
           "play": "€0.05 - €940.00",
@@ -2994,7 +2994,7 @@
           "local": "16,99 €",
           "localAmount": 16.99,
           "family": 44.22,
-          "ppp": 26.42
+          "ppp": 26.67
         },
         "br": {
           "play": "R$0.30 - R$5,200.00",
@@ -3002,7 +3002,7 @@
           "local": "R$ 34,90",
           "localAmount": 34.9,
           "family": 13.44,
-          "ppp": 13.43
+          "ppp": 13.18
         },
         "gb": {
           "play": "£0.05 - £810.00",
@@ -3010,7 +3010,7 @@
           "local": "£16.99",
           "localAmount": 16.99,
           "family": 34.48,
-          "ppp": 25.7
+          "ppp": 25.94
         },
         "dk": {
           "play": "0,40 kr. - 7.000,00 kr.",
@@ -3018,14 +3018,14 @@
           "local": "209,00 kr",
           "localAmount": 209,
           "family": 59.06,
-          "ppp": 36.49
+          "ppp": 36.98
         },
         "ar": {
           "premium": 4.99,
           "local": "USD 4.99",
           "localAmount": 4.99,
           "family": 9.49,
-          "ppp": 11.29,
+          "ppp": 9.68,
           "play": "ARS 74.75 - ARS 1,494,985.05"
         }
       }
@@ -3287,7 +3287,7 @@
           "standard": 2.89,
           "local": "Rs 800.00",
           "localAmount": 800,
-          "ppp": 11.45
+          "ppp": 10.78
         },
         "ca": {
           "standard": 13.36,
@@ -3304,7 +3304,7 @@
           "standard": 3.66,
           "local": "EGP 190.00",
           "localAmount": 190,
-          "ppp": 22.99
+          "ppp": 21.05
         },
         "au": {
           "standard": 14.59,
@@ -3318,28 +3318,28 @@
           "standard": 7.15,
           "local": "₱ 449.00",
           "localAmount": 449,
-          "ppp": 23.24
+          "ppp": 23.17
         },
         "in": {
           "premium": 6.76,
           "standard": 5.2,
           "local": "₹ 499",
           "localAmount": 499,
-          "ppp": 24.92
+          "ppp": 24.62
         },
         "tr": {
           "standard": 5.91,
           "local": "₺289,99",
           "localAmount": 289.99,
           "premium": 7.75,
-          "ppp": 13.77
+          "ppp": 11.17
         },
         "ng": {
           "premium": 6.4,
           "standard": 4.89,
           "local": "₦ 6,500.00",
           "localAmount": 6500,
-          "ppp": 29.75
+          "ppp": 27.61
         },
         "mx": {
           "premium": 20.41
@@ -3349,35 +3349,35 @@
           "local": "13,99 €",
           "localAmount": 13.99,
           "premium": 22.67,
-          "ppp": 19.46
+          "ppp": 19.57
         },
         "fr": {
           "standard": 17,
           "local": "14,99 €",
           "localAmount": 14.99,
           "premium": 24.94,
-          "ppp": 23.31
+          "ppp": 23.53
         },
         "br": {
           "standard": 8.63,
           "local": "R$ 44,90",
           "localAmount": 44.9,
           "premium": 10.75,
-          "ppp": 17.28
+          "ppp": 16.96
         },
         "gb": {
           "standard": 17.23,
           "local": "£12.99",
           "localAmount": 12.99,
           "premium": 25.19,
-          "ppp": 19.65
+          "ppp": 19.83
         },
         "dk": {
           "standard": 22.62,
           "local": "149,00 kr",
           "localAmount": 149,
           "premium": 28.7,
-          "ppp": 26.01
+          "ppp": 26.37
         }
       }
     },
@@ -3427,7 +3427,7 @@
           "play": "$4.99 - $203.88"
         },
         "jp": {
-          "play": "¥7 - ¥790,500"
+          "play": "¥580 - ¥17,200"
         },
         "pk": {
           "play": "Rs 199.00 - Rs 29,700.00"
