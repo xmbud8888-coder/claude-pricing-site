@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "policy": "所有数字必须核验自官方来源才展示；未核验的字段为 null，由管线抓官方页面后回填",
   "provenance": [
     {
@@ -30,7 +30,7 @@
       ],
       "label": "Claude · Google Play 各区内购区间",
       "status": "verified",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）"
     },
     {
@@ -51,7 +51,7 @@
       "label": "ChatGPT · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-grok",
@@ -71,7 +71,7 @@
       "label": "Grok · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "chatgpt-web",
@@ -113,7 +113,7 @@
       ],
       "label": "购买力平价换算率（IMF PPPEX）",
       "status": "verified",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "source": "IMF DataMapper API（PPPEX，2027 年值）"
     },
     {
@@ -153,7 +153,7 @@
       "label": "Perplexity · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-copilot",
@@ -193,7 +193,7 @@
       "label": "CapCut · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，17/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-characterai",
@@ -212,7 +212,7 @@
       "label": "Character.AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-suno",
@@ -232,7 +232,7 @@
       "label": "Suno · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-kling",
@@ -252,7 +252,7 @@
       "label": "Kling AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-sora",
@@ -290,7 +290,7 @@
       "label": "Kimi · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-glm",
@@ -309,7 +309,7 @@
       "label": "GLM · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-leonardo",
@@ -329,7 +329,7 @@
       "label": "Leonardo AI · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-manus",
@@ -349,7 +349,7 @@
       "label": "Manus · Google Play 各区内购区间",
       "status": "verified",
       "source": "play.google.com 各区商店页（管线直抓，18/18 区）",
-      "verifiedAt": "2027-01-01"
+      "verifiedAt": "2027-01-02"
     },
     {
       "key": "appstore-catcosplay",
@@ -873,7 +873,7 @@
           "localAmount": 179,
           "max5x": 151.68,
           "max20x": 303.52,
-          "play": "159,99 kr. - 6.299,00 kr.",
+          "play": "159.99 kr. - 6,299.00 kr.",
           "ppp": 31.68
         }
       },
@@ -3179,7 +3179,7 @@
           "ads": 10.99
         },
         "jp": {
-          "play": "¥310 - ¥19,200"
+          "play": "¥8 - ¥14,600"
         },
         "pk": {
           "play": "Rs 460.00 - Rs 27,800.00"
@@ -3225,7 +3225,7 @@
           "play": "£2.19 - £134.99"
         },
         "dk": {
-          "play": "19,00 kr. - 1.249,00 kr.",
+          "play": "19.00 kr. - 1,249.00 kr.",
           "ads": 11.99
         },
         "ar": {
